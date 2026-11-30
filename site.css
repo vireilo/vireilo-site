@@ -114,6 +114,7 @@ a{color:inherit}
 .two{display:grid;grid-template-columns:1fr 1fr;gap:2rem 4rem}
 .two li{padding-top:1.3rem}
 .two h3{margin-bottom:.7rem;color:var(--copper-light)}
+.two a{color:var(--copper-light);text-underline-offset:.25em}
 .note{margin-top:3rem;border:1px solid var(--rule-dark);padding:1.4rem 1.6rem;font-size:var(--t-small);max-width:62rem}
 
 .close{background:linear-gradient(100deg,var(--copper),var(--copper-light));color:var(--ink)}
