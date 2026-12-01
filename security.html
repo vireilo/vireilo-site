@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Information Security Policy | Vireilo Ventures</title>
+  <meta name="description" content="Information Security Policy for Vireilo Ventures LLC: how we identify, mitigate and monitor information security risks." />
+  <link rel="canonical" href="https://vireilo.com/security.html" />
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Information Security Policy | Vireilo Ventures" />
+  <meta property="og:url" content="https://vireilo.com/security.html" />
+  <meta property="og:image" content="https://vireilo.com/assets/og.png" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 40 40%27%3E%3Cpath d=%27M20 36 C20 28 20 22 20 16%27 stroke=%27%231B4D3E%27 stroke-width=%272.4%27 fill=%27none%27 stroke-linecap=%27round%27/%3E%3Cpath d=%27M20 18 C17 10 20 4 20 2 C20 4 23 10 20 18 Z M19 21 C12 19 8 13 8 9 C13 10 18 14 19 21 Z M21 21 C28 19 32 13 32 9 C27 10 22 14 21 21 Z%27 fill=%27%231B4D3E%27/%3E%3C/svg%3E" />
+  <link rel="preload" href="fonts/archivo-var.woff2" as="font" type="font/woff2" crossorigin />
+  <link rel="stylesheet" href="site.css" />
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <div class="progress" id="progress"></div>
+  <nav class="nav" id="nav" aria-label="Primary">
+    <a href="index.html" class="nav-logo" aria-label="Vireilo Ventures, home"><span class="wm" aria-hidden="true">VIRE<span class="il">I<svg class="leaf" viewBox="0 0 40 40" aria-hidden="true"><path class="stem" pathLength="1" d="M20 36 C20 28 20 22 20 16"/><path class="blade b1" d="M20 18 C17 10 20 4 20 2 C20 4 23 10 20 18 Z"/><path class="blade b2" d="M19 21 C12 19 8 13 8 9 C13 10 18 14 19 21 Z"/><path class="blade b3" d="M21 21 C28 19 32 13 32 9 C27 10 22 14 21 21 Z"/></svg></span>LO</span><small>Ventures</small></a>
+    <button class="menu-btn" id="menuBtn" type="button" aria-expanded="false" aria-controls="navLinks">Menu</button>
+    <div class="nav-links" id="navLinks">
+      <a href="index.html#meaning">Meaning</a>
+      <a href="index.html#mission">Mission</a>
+      <a href="index.html#values">Values</a>
+      <a href="index.html#philosophy">Philosophy</a>
+      <a href="index.html#structure">Structure</a>
+      <a href="contact.html">Contact</a>
+      <a href="login.html" class="dash" id="login-link">Login</a>
+    </div>
+  </nav>
+
+  <main class="page" id="main">
+    <div class="page-inner policy">
+      <h1>Information Security Policy</h1>
+      <p class="updated">Version: 1.0 · Effective: December 1, 2026 · Owner: Julian Mills, Managing Member</p>
+      <p class="updated">Reviewed: at least once a year, and after any significant change or incident.</p>
+
+      <h2>1. Purpose and scope</h2>
+      <p>This policy sets out how Vireilo Ventures LLC (&quot;Vireilo&quot;, &quot;we&quot;) protects the information it holds. It applies to every person who works for or on behalf of Vireilo, and to every system, account, device and vendor used to store, process or transmit company or customer information.</p>
+      <p>It covers, in particular, consumer financial information that Vireilo receives through third-party services such as Plaid.</p>
+      <h2>2. Responsibility</h2>
+      <p>The Managing Member is the security owner. The security owner approves this policy, keeps the risk register, decides who is given access, and leads the response to any security incident.</p>
+      <p>Everyone who is given access to Vireilo systems must read this policy and follow it. Breaches of the policy are reported to the security owner.</p>
+      <h2>3. Risk management</h2>
+      <ul>
+        <li>Identify. We keep a written risk register listing the systems that hold company and customer information, the threats to each, and how likely and how serious each threat is.</li>
+        <li>Mitigate. Each risk on the register has an assigned control from this policy, or a recorded decision to accept it.</li>
+        <li>Monitor. The register is reviewed at least once a year, and whenever a system, vendor or product feature that touches customer information is added or changed.</li>
+      </ul>
+      <h2>4. Access control</h2>
+      <ul>
+        <li>Access is granted on a least-privilege basis: a person receives only the access their work requires.</li>
+        <li>Every person uses their own named account. Accounts are not shared.</li>
+        <li>Multi-factor authentication is required on every account that can reach customer information or production systems, including email, source control, hosting, payment and banking-data providers.</li>
+        <li>Passwords are unique to each account and are stored in a password manager.</li>
+        <li>Access is reviewed at least every quarter, and is removed on the day a person no longer needs it.</li>
+        <li>At the effective date of this policy, production systems and customer information are accessible only to the Managing Member.</li>
+      </ul>
+      <h2>5. Data protection</h2>
+      <ul>
+        <li>We collect and keep only the information needed to provide the service.</li>
+        <li>Information is encrypted in transit using TLS 1.2 or later.</li>
+        <li>Customer information stored by Vireilo or its providers is encrypted at rest.</li>
+        <li>We do not collect or store bank account sign-in credentials. Bank connections are made through Plaid.</li>
+        <li>API keys, access tokens and other secrets are stored as server-side secrets. They are never placed in source code, client-side code, email or chat.</li>
+        <li>Consumer financial information is used only for the purpose the consumer agreed to, and is not sold.</li>
+        <li>Information is deleted when it is no longer needed, or when a consumer asks and the law allows.</li>
+      </ul>
+      <h2>6. Devices</h2>
+      <ul>
+        <li>Laptops and phones used for company work have full-disk encryption and an automatic screen lock with a passcode.</li>
+        <li>Operating systems and applications are kept up to date, with security updates applied promptly.</li>
+        <li>A lost or stolen device is reported to the security owner immediately, and its access is revoked.</li>
+      </ul>
+      <h2>7. Software development and change</h2>
+      <ul>
+        <li>All code is kept in version control. Changes reach production through reviewed pull requests.</li>
+        <li>Development and testing use test credentials and test data, kept separate from production.</li>
+        <li>Third-party software dependencies are kept current, and known vulnerabilities are fixed according to their severity.</li>
+      </ul>
+      <h2>8. Vendors</h2>
+      <p>Vireilo uses established service providers for hosting, payments, messaging and financial-data connectivity. Before a vendor is given customer information, the security owner reviews its published security practices and independent attestations where available. The list of vendors is reviewed with the risk register.</p>
+      <h2>9. Logging and monitoring</h2>
+      <ul>
+        <li>Sign-in and administrative activity is logged by the providers we use, and sign-in alerts are turned on where they are offered.</li>
+        <li>Logs and alerts are reviewed when an alert is raised, and as part of each quarterly access review.</li>
+      </ul>
+      <h2>10. Incident response</h2>
+      <p>A security incident is any suspected or confirmed unauthorized access to, or loss of, company or customer information. When one is suspected, the security owner:</p>
+      <ul>
+        <li>contains it, by revoking access, rotating credentials or taking a system offline;</li>
+        <li>assesses what information and which people are affected;</li>
+        <li>notifies affected consumers, partners (including Plaid) and regulators as required by law and by contract;</li>
+        <li>records what happened and what was done; and</li>
+        <li>reviews the cause and updates the controls in this policy.</li>
+      </ul>
+      <h2>11. Backup and continuity</h2>
+      <p>Source code and business records are held with providers that keep redundant copies. Critical data is backed up, and restoring from backup is tested at least once a year.</p>
+      <h2>12. Awareness</h2>
+      <p>Everyone with access to Vireilo systems reviews this policy when they are given access and once a year after that, including guidance on phishing and on handling customer information.</p>
+      <h2>13. Exceptions and review</h2>
+      <p>Any exception to this policy must be approved in writing by the security owner and recorded with the risk register. This policy is reviewed at least once a year and updated when our systems, vendors or legal obligations change.</p>
+      <h2>14. Contact</h2>
+      <p>Questions about this policy, and reports of a suspected security issue, go to <a href="mailto:hello@vireilo.com">hello@vireilo.com</a>.</p>
+    </div>
+  </main>
+
+  <footer class="foot">
+    <div class="foot-in">
+      <div>
+        <span class="wm" aria-hidden="true">VIRE<span class="il">I<svg class="leaf" viewBox="0 0 40 40" aria-hidden="true"><path class="stem" pathLength="1" d="M20 36 C20 28 20 22 20 16"/><path class="blade b1" d="M20 18 C17 10 20 4 20 2 C20 4 23 10 20 18 Z"/><path class="blade b2" d="M19 21 C12 19 8 13 8 9 C13 10 18 14 19 21 Z"/><path class="blade b3" d="M21 21 C28 19 32 13 32 9 C27 10 22 14 21 21 Z"/></svg></span>LO</span>
+        <p class="about">Technology-enabled enterprise platform. Own. Operate. Scale.<br />Vireilo Management LLC is the management arm of Vireilo Ventures LLC and is publicly identified as Vireilo Ventures Management.</p>
+      </div>
+      <div>
+        <h2>Platform</h2>
+        <ul>
+          <li><a href="index.html#platform">Positioning</a></li>
+          <li><a href="index.html#meaning">Brand Meaning</a></li>
+          <li><a href="index.html#mission">Mission &amp; Vision</a></li>
+          <li><a href="index.html#values">Core Values</a></li>
+        </ul>
+      </div>
+      <div>
+        <h2>Company</h2>
+        <ul>
+          <li><a href="index.html#philosophy">Investment Approach</a></li>
+          <li><a href="index.html#legacy">Legacy</a></li>
+          <li><a href="index.html#structure">Enterprise Structure</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+      <div>
+        <h2>Legal</h2>
+        <ul>
+          <li><a href="privacy.html">Privacy Policy</a></li>
+          <li><a href="terms.html">Terms of Service</a></li>
+          <li><a href="security.html">Security Policy</a></li>
+          <li><a href="sms-consent.html">SMS Opt-In</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-base">© 2026 Vireilo Ventures LLC. Vireilo Ventures Management is the public-facing designation of Vireilo Management LLC.</div>
+  </footer>
+
+  <script src="site.js" defer></script>
+</body>
+</html>
